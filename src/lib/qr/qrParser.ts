@@ -16,7 +16,7 @@ export function encodeCalculationToURL(
   type: "Salary" | "Tax" | "Loan" | "EMI" | "Savings" | "Investment",
   params: Record<string, any>
 ): string {
-  const baseUrl = typeof window !== "undefined" ? window.location.origin : "https://finora.app";
+  const baseUrl = typeof window !== "undefined" ? window.location.origin : "https://calculate.app";
   let path = "/bd/salary-calculator";
   if (type === "Tax") path = "/bd/tax-calculator";
   if (type === "Loan") path = "/bd/loan-calculator";
@@ -52,8 +52,8 @@ export function decodeQRData(scannedText: string): DecodedQRData {
           params: parsed,
           userAccount: {
             id: parsed.accountId || parsed.id || "USR-88492",
-            name: parsed.name || "Finora User Account",
-            email: parsed.email || "user@finora.app",
+            name: parsed.name || "Calculate User Account",
+            email: parsed.email || "user@calculate.app",
           },
         };
       }

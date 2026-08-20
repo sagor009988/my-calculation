@@ -3,8 +3,8 @@ import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { SITE_CONFIG } from "@/lib/config/site";
 
 export const metadata = {
-  title: "Financial & Tax Disclaimer – Finora",
-  description: "Official disclaimers regarding financial and tax calculation accuracy on Finora.",
+  title: "Financial & Tax Disclaimer – Calculate",
+  description: "Official disclaimers regarding financial and tax calculation accuracy on Calculate.",
 };
 
 export default function DisclaimerPage() {

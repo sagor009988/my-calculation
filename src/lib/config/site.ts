@@ -1,9 +1,9 @@
 export const SITE_CONFIG = {
-  name: "Finora",
-  internalCodeName: "Finora",
+  name: "Calculate",
+  internalCodeName: "Calculate",
   tagline: "Understand Your Money in Seconds",
   subtitle: "Simple salary, tax, loan and financial calculators designed for everyday decisions.",
-  domain: "https://finora.app",
+  domain: "https://calculate.app",
   primaryMarket: "BD",
   defaultCurrency: {
     code: "BDT",

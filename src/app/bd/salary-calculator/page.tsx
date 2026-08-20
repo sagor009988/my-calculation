@@ -7,9 +7,10 @@ import { buildCalculatorJsonLd, JsonLd } from "@/components/seo/JsonLd";
 import { Info, Calculator, CheckCircle2, HelpCircle } from "lucide-react";
 
 export const metadata = {
-  title: "Bangladesh Salary Calculator – Gross to Net Salary Calculator",
+  title: "My Calculation – Bangladesh Gross to Net Salary Calculator",
   description: "Calculate your take-home net salary in Bangladesh. Convert gross salary into monthly take-home income after basic allowances, provident fund, and NBR income tax.",
   keywords: [
+    "My Calculation",
     "Bangladesh salary calculator",
     "gross to net salary Bangladesh",
     "take home salary calculator BD",
@@ -38,9 +39,9 @@ export default function BDSalaryCalculatorPage() {
     <div className="space-y-10">
       <JsonLd
         data={buildCalculatorJsonLd({
-          name: "Bangladesh Salary Calculator",
+          name: "My Calculation - Bangladesh Salary Calculator",
           description: "Gross to Net Salary Calculator for Bangladesh",
-          url: "https://finora.app/bd/salary-calculator",
+          url: "https://mycalculation.app/bd/salary-calculator",
         })}
       />
 

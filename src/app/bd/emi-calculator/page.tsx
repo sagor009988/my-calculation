@@ -34,7 +34,7 @@ export default function BDEMICalculatorPage() {
         data={buildCalculatorJsonLd({
           name: "Bangladesh EMI Calculator",
           description: "Monthly EMI and Prepayment Scenario Calculator",
-          url: "https://finora.app/bd/emi-calculator",
+          url: "https://calculate.app/bd/emi-calculator",
         })}
       />
 

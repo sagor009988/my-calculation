@@ -72,14 +72,14 @@ export const QRCodeGeneratorModal: React.FC<QRCodeGeneratorModalProps> = ({
         >
           <QRCodeSVG value={qrValue} size={180} level="H" includeMargin />
           <p className="text-[10px] font-mono font-bold text-slate-500 mt-2">
-            FINORA • {type.toUpperCase()} STATUS
+            CALCULATE • {type.toUpperCase()} STATUS
           </p>
         </div>
 
         {/* Text Preview & Actions */}
         <div className="space-y-2 text-xs">
           <p className="text-slate-500 dark:text-slate-400">
-            Scan this QR code with any smartphone camera or Finora scanner to instantly load this status.
+            Scan this QR code with any smartphone camera or Calculate scanner to instantly load this status.
           </p>
 
           <div className="flex items-center gap-2 pt-2">

@@ -30,7 +30,7 @@ export default function InvestmentCalculatorPage() {
         data={buildCalculatorJsonLd({
           name: "Investment Calculator",
           description: "SIP and Mutual Fund Investment Return Projection Calculator",
-          url: "https://finora.app/investment-calculator",
+          url: "https://calculate.app/investment-calculator",
         })}
       />
 

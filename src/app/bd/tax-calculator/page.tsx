@@ -39,7 +39,7 @@ export default function BDTaxCalculatorPage() {
         data={buildCalculatorJsonLd({
           name: "Bangladesh Income Tax Calculator",
           description: "Estimate annual income tax liabilities for Bangladesh (2024–2025)",
-          url: "https://finora.app/bd/tax-calculator",
+          url: "https://calculate.app/bd/tax-calculator",
         })}
       />
 

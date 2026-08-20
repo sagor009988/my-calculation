@@ -4,8 +4,8 @@ import { SITE_CONFIG } from "@/lib/config/site";
 import { ShieldCheck, Sparkles, Lock, Globe } from "lucide-react";
 
 export const metadata = {
-  title: "About Finora – Modern Financial Platform",
-  description: "Learn about Finora, our mission to simplify salary, tax, loan, and financial decisions in Bangladesh with privacy-first tools.",
+  title: "About Calculate – Modern Financial Platform",
+  description: "Learn about Calculate, our mission to simplify salary, tax, loan, and financial decisions in Bangladesh with privacy-first tools.",
 };
 
 export default function AboutPage() {

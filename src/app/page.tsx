@@ -22,8 +22,8 @@ import {
 } from "lucide-react";
 
 export const metadata = {
-  title: "Finora - Understand Your Money in Seconds | Financial Calculators Bangladesh",
-  description: "Simple salary, tax, loan and financial calculators designed for everyday decisions in Bangladesh. Fast, free, privacy-first calculations.",
+  title: "My Calculation - Understand Your Money in Seconds | Financial Calculators",
+  description: "Simple salary, tax, loan and financial calculators designed for everyday decisions. Fast, free, privacy-first calculations.",
 };
 
 export default function HomePage() {
@@ -34,11 +34,11 @@ export default function HomePage() {
     },
     {
       question: "Are these financial and tax calculations guaranteed?",
-      answer: "Calculations on Finora are estimates based on standard Finance Act 2024 tax slabs and reducing-balance loan formulas. Individual circumstances, company-specific perks, or municipal tax rules may vary.",
+      answer: "Calculations on My Calculation are estimates based on standard Finance Act 2024 tax slabs and reducing-balance loan formulas. Individual circumstances, company-specific perks, or municipal tax rules may vary.",
     },
     {
       question: "Is my personal financial data saved on any server?",
-      answer: "No. Finora operates 100% client-side in your browser. None of your entered salary, loan amount, or tax information is stored or transmitted to any server.",
+      answer: "No. My Calculation operates 100% client-side in your browser. None of your entered salary, loan amount, or tax information is stored or transmitted to any server.",
     },
     {
       question: "What is the tax-free income limit in Bangladesh for 2024–2025?",
@@ -236,7 +236,7 @@ export default function HomePage() {
             Trust & Transparency
           </span>
           <h2 className="text-3xl font-black text-slate-900 dark:text-white tracking-tight">
-            Why Choose Finora?
+            Why Choose Calculate?
           </h2>
           <p className="text-xs text-slate-500 dark:text-slate-400">
             Built for modern consumers who demand fast, transparent, and private financial planning tools.
@@ -329,10 +329,10 @@ export default function HomePage() {
           Comprehensive Bangladesh Financial & Tax Calculators
         </h2>
         <p>
-          Navigating salary structures, personal income tax liabilities, bank loan EMIs, and monthly savings goals in Bangladesh can be confusing. Finora provides a suite of fast, reliable calculators built specifically for Bangladesh employees, freelancers, business owners, and borrowers.
+          Navigating salary structures, personal income tax liabilities, bank loan EMIs, and monthly savings goals in Bangladesh can be confusing. Calculate provides a suite of fast, reliable calculators built specifically for Bangladesh employees, freelancers, business owners, and borrowers.
         </p>
         <p>
-          Whether you need a <strong>Bangladesh salary calculator</strong> to determine your monthly take-home salary, an <strong>income tax calculator</strong> to calculate NBR tax slabs for 2024–2025, or a <strong>loan EMI calculator</strong> to plan home or personal financing, Finora gives you clear insights with transparent formulas and zero hidden charges.
+          Whether you need a <strong>Bangladesh salary calculator</strong> to determine your monthly take-home salary, an <strong>income tax calculator</strong> to calculate NBR tax slabs for 2024–2025, or a <strong>loan EMI calculator</strong> to plan home or personal financing, Calculate gives you clear insights with transparent formulas and zero hidden charges.
         </p>
       </section>
 

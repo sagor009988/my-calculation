@@ -55,7 +55,7 @@ export const Footer: React.FC = () => {
             <ul className="space-y-2">
               <li><Link href="/how-it-works" className="hover:text-emerald-600 dark:hover:text-emerald-400 transition">How It Works</Link></li>
               <li><Link href="/tools" className="hover:text-emerald-600 dark:hover:text-emerald-400 transition">All Financial Tools</Link></li>
-              <li><Link href="/about" className="hover:text-emerald-600 dark:hover:text-emerald-400 transition">About Finora</Link></li>
+              <li><Link href="/about" className="hover:text-emerald-600 dark:hover:text-emerald-400 transition">About Calculate</Link></li>
               <li><Link href="/contact" className="hover:text-emerald-600 dark:hover:text-emerald-400 transition">Contact Us</Link></li>
             </ul>
           </div>

@@ -34,7 +34,7 @@ export default function SavingsCalculatorPage() {
         data={buildCalculatorJsonLd({
           name: "Savings Calculator",
           description: "Compound Interest and Savings Growth Calculator",
-          url: "https://finora.app/savings-calculator",
+          url: "https://calculate.app/savings-calculator",
         })}
       />
 

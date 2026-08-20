@@ -4,7 +4,7 @@ import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { ArrowRight, DollarSign, Landmark, CreditCard, PiggyBank } from "lucide-react";
 
 export const metadata = {
-  title: "Bangladesh Financial Calculators Portal - Finora",
+  title: "Bangladesh Financial Calculators Portal - Calculate",
   description: "Calculate salary, income tax, loans, and EMI in Bangladesh with updated 2024–2025 NBR rules and bank interest rates.",
 };
 

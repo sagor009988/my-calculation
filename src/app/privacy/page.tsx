@@ -2,8 +2,8 @@ import React from "react";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 
 export const metadata = {
-  title: "Privacy Policy – Finora",
-  description: "Finora Privacy Policy: client-side processing, no database tracking, 100% privacy.",
+  title: "Privacy Policy – Calculate",
+  description: "Calculate Privacy Policy: client-side processing, no database tracking, 100% privacy.",
 };
 
 export default function PrivacyPage() {

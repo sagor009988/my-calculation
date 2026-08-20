@@ -34,7 +34,7 @@ export default function BDLoanCalculatorPage() {
         data={buildCalculatorJsonLd({
           name: "Bangladesh Loan Calculator",
           description: "Loan Amortization and Interest Calculator for Bangladesh",
-          url: "https://finora.app/bd/loan-calculator",
+          url: "https://calculate.app/bd/loan-calculator",
         })}
       />
 

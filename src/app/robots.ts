@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://finora.app/sitemap.xml",
+    sitemap: "https://calculate.app/sitemap.xml",
   };
 }

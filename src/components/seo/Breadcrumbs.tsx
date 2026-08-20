@@ -18,7 +18,7 @@ export const Breadcrumbs: React.FC<BreadcrumbsProps> = ({ items }) => {
   const jsonLdData = buildBreadcrumbJsonLd(
     fullCrumbs.map((c) => ({
       name: c.name,
-      item: `https://finora.app${c.url}`,
+      item: `https://calculate.app${c.url}`,
     }))
   );
 

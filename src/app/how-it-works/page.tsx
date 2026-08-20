@@ -2,8 +2,8 @@ import React from "react";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 
 export const metadata = {
-  title: "How It Works – Finora Formulas & Calculation Methods",
-  description: "Learn how Finora calculates salary components, NBR income tax slabs, loan amortization, and compound savings.",
+  title: "How It Works – Calculate Formulas & Calculation Methods",
+  description: "Learn how Calculate computes salary components, NBR income tax slabs, loan amortization, and compound savings.",
 };
 
 export default function HowItWorksPage() {
@@ -13,7 +13,7 @@ export default function HowItWorksPage() {
 
       <div className="space-y-3">
         <h1 className="text-3xl font-black text-slate-900 dark:text-white tracking-tight">
-          How Finora Calculations Work
+          How Calculate Works
         </h1>
         <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
           Full mathematical transparency for every financial formula used across our calculators.

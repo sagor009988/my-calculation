@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#0f766e" />
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#6ee7b7" />
+    </linearGradient>
+  </defs>
+  <!-- Background Card -->
+  <rect width="512" height="512" rx="128" fill="url(#bg)" />
+  
+  <!-- Calculator Display Window -->
+  <rect x="110" y="100" width="292" height="76" rx="20" fill="#ffffff" fill-opacity="0.95" />
+  <text x="375" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="38" font-weight="900" fill="#0f172a" text-anchor="end">৳ 48,333</text>
+  
+  <!-- Calc Keypad Buttons -->
+  <rect x="110" y="210" width="76" height="76" rx="20" fill="url(#glow)" />
+  <rect x="218" y="210" width="76" height="76" rx="20" fill="url(#glow)" />
+  <rect x="326" y="210" width="76" height="76" rx="20" fill="#34d399" />
+  
+  <rect x="110" y="318" width="76" height="76" rx="20" fill="url(#glow)" />
+  <rect x="218" y="318" width="76" height="76" rx="20" fill="url(#glow)" />
+  <rect x="326" y="318" width="76" height="76" rx="20" fill="#34d399" />
+
+  <!-- Plus / Equals glyphs -->
+  <path d="M352 248 h24 M364 236 v24" stroke="#064e3b" stroke-width="8" stroke-linecap="round" />
+  <path d="M350 348 h28 M350 364 h28" stroke="#064e3b" stroke-width="8" stroke-linecap="round" />
+</svg>
