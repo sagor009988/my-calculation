@@ -16,9 +16,9 @@ import { QRCodeGeneratorModal } from "@/components/modals/QRCodeGeneratorModal";
 import { downloadAsPDF, downloadAsPNG } from "@/lib/export/pdfExport";
 
 export const LoanCalculator: React.FC = () => {
-  const [loanAmount, setLoanAmount] = useState<number>(500000);
-  const [interestRate, setInterestRate] = useState<number>(8.5);
-  const [loanYears, setLoanYears] = useState<number>(5);
+  const [loanAmount, setLoanAmount] = useState<number>(0);
+  const [interestRate, setInterestRate] = useState<number>(0);
+  const [loanYears, setLoanYears] = useState<number>(0);
   const [loanMonths, setLoanMonths] = useState<number>(0);
   const [frequency, setFrequency] = useState<PaymentFrequency>("monthly");
 
@@ -86,6 +86,7 @@ export const LoanCalculator: React.FC = () => {
             min={0}
             max={30}
             step={0.25}
+            placeholder="e.g. 8.5"
             showSlider
             required
           />

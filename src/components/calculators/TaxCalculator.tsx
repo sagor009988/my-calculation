@@ -12,11 +12,11 @@ import { downloadAsPDF, downloadAsPNG } from "@/lib/export/pdfExport";
 import { Landmark, ShieldCheck, Info } from "lucide-react";
 
 export const TaxCalculator: React.FC = () => {
-  const [annualIncome, setAnnualIncome] = useState<number>(600000);
+  const [annualIncome, setAnnualIncome] = useState<number>(0);
   const [salaryIncome, setSalaryIncome] = useState<number>(0);
   const [otherIncome, setOtherIncome] = useState<number>(0);
   const [bonus, setBonus] = useState<number>(0);
-  const [eligibleInvestment, setEligibleInvestment] = useState<number>(100000);
+  const [eligibleInvestment, setEligibleInvestment] = useState<number>(0);
   const [allowableDeductions, setAllowableDeductions] = useState<number>(0);
   const [taxCategory, setTaxCategory] = useState<TaxPayerCategory>("general");
   const [locationZone, setLocationZone] = useState<LocationZone>("dhakaChittagongCityCorporation");

@@ -13,6 +13,7 @@ interface PercentageInputProps {
   step?: number;
   showSlider?: boolean;
   required?: boolean;
+  placeholder?: string;
 }
 
 export const PercentageInput: React.FC<PercentageInputProps> = ({
@@ -25,6 +26,7 @@ export const PercentageInput: React.FC<PercentageInputProps> = ({
   step = 0.25,
   showSlider = true,
   required = false,
+  placeholder = "e.g. 10",
 }) => {
   return (
     <div className="space-y-2">
@@ -32,9 +34,11 @@ export const PercentageInput: React.FC<PercentageInputProps> = ({
         <label htmlFor={id} className="text-sm font-semibold text-slate-800 dark:text-slate-200">
           {label} {required && <span className="text-rose-500">*</span>}
         </label>
-        <span className="text-xs font-mono font-medium text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 px-2 py-0.5 rounded border border-emerald-200/50 dark:border-emerald-800/40">
-          {value}%
-        </span>
+        {value > 0 && (
+          <span className="text-xs font-mono font-medium text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 px-2 py-0.5 rounded border border-emerald-200/50 dark:border-emerald-800/40">
+            {value}%
+          </span>
+        )}
       </div>
 
       <div className="relative rounded-xl shadow-sm">
@@ -50,7 +54,8 @@ export const PercentageInput: React.FC<PercentageInputProps> = ({
           min={min}
           max={max}
           step={step}
-          className="block w-full rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/90 py-3 pl-4 pr-10 text-slate-900 dark:text-white font-semibold text-lg focus:border-emerald-500 focus:outline-none focus:ring-2 focus:ring-emerald-500/20 transition duration-150"
+          placeholder={placeholder}
+          className="block w-full rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/90 py-3 pl-4 pr-10 text-slate-900 dark:text-white font-semibold text-lg placeholder:text-slate-400 focus:border-emerald-500 focus:outline-none focus:ring-2 focus:ring-emerald-500/20 transition duration-150"
         />
         <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3.5">
           <Percent className="w-5 h-5 text-slate-400" />

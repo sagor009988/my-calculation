@@ -17,7 +17,7 @@ import { downloadAsPDF, downloadAsPNG } from "@/lib/export/pdfExport";
 export const SalaryCalculator: React.FC = () => {
   const [period, setPeriod] = useState<"monthly" | "annual">("monthly");
   const [mode, setMode] = useState<"simple" | "detailed">("simple");
-  const [grossSalary, setGrossSalary] = useState<number>(50000);
+  const [grossSalary, setGrossSalary] = useState<number>(0);
   
   // Detailed fields
   const [basicSalary, setBasicSalary] = useState<number>(0);
@@ -75,7 +75,7 @@ export const SalaryCalculator: React.FC = () => {
   }, [period, mode, grossSalary, basicSalary, housingAllowance, medicalAllowance, transportAllowance, bonus, pfPercent, otherDeductions, taxCategory]);
 
   const handleReset = () => {
-    setGrossSalary(50000);
+    setGrossSalary(0);
     setBasicSalary(0);
     setHousingAllowance(0);
     setMedicalAllowance(0);

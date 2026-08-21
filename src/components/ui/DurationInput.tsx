@@ -28,9 +28,11 @@ export const DurationInput: React.FC<DurationInputProps> = ({
         <label htmlFor={id} className="text-sm font-semibold text-slate-800 dark:text-slate-200">
           {label}
         </label>
-        <span className="text-xs font-mono font-medium text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 px-2 py-0.5 rounded border border-emerald-200/50 dark:border-emerald-800/40">
-          {years} Yr{years !== 1 ? "s" : ""} {months > 0 ? `${months} Mo` : ""}
-        </span>
+        {(years > 0 || months > 0) && (
+          <span className="text-xs font-mono font-medium text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 px-2 py-0.5 rounded border border-emerald-200/50 dark:border-emerald-800/40">
+            {years > 0 ? `${years} Yr${years !== 1 ? "s" : ""}` : ""} {months > 0 ? `${months} Mo` : ""}
+          </span>
+        )}
       </div>
 
       <div className="grid grid-cols-2 gap-3">

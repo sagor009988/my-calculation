@@ -15,10 +15,10 @@ import { QRCodeGeneratorModal } from "@/components/modals/QRCodeGeneratorModal";
 import { downloadAsPDF, downloadAsPNG } from "@/lib/export/pdfExport";
 
 export const InvestmentCalculator: React.FC = () => {
-  const [initialInvestment, setInitialInvestment] = useState<number>(100000);
-  const [monthlyInvestment, setMonthlyInvestment] = useState<number>(10000);
-  const [expectedReturn, setExpectedReturn] = useState<number>(10.0);
-  const [durationYears, setDurationYears] = useState<number>(10);
+  const [initialInvestment, setInitialInvestment] = useState<number>(0);
+  const [monthlyInvestment, setMonthlyInvestment] = useState<number>(0);
+  const [expectedReturn, setExpectedReturn] = useState<number>(0);
+  const [durationYears, setDurationYears] = useState<number>(0);
 
   const [result, setResult] = useState<InvestmentResult | null>(null);
   const [isQROpen, setIsQROpen] = useState(false);
@@ -93,6 +93,7 @@ export const InvestmentCalculator: React.FC = () => {
             min={0}
             max={30}
             step={0.5}
+            placeholder="e.g. 10.0"
             showSlider
           />
 

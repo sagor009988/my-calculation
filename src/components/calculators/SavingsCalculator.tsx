@@ -15,10 +15,10 @@ import { downloadAsPDF, downloadAsPNG } from "@/lib/export/pdfExport";
 import { PiggyBank, BookOpen } from "lucide-react";
 
 export const SavingsCalculator: React.FC = () => {
-  const [initialAmount, setInitialAmount] = useState<number>(50000);
-  const [monthlyContribution, setMonthlyContribution] = useState<number>(5000);
-  const [returnRate, setReturnRate] = useState<number>(7.5);
-  const [durationYears, setDurationYears] = useState<number>(5);
+  const [initialAmount, setInitialAmount] = useState<number>(0);
+  const [monthlyContribution, setMonthlyContribution] = useState<number>(0);
+  const [returnRate, setReturnRate] = useState<number>(0);
+  const [durationYears, setDurationYears] = useState<number>(0);
 
   const [result, setResult] = useState<SavingsResult | null>(null);
   const [isQROpen, setIsQROpen] = useState(false);
@@ -93,6 +93,7 @@ export const SavingsCalculator: React.FC = () => {
             min={0}
             max={20}
             step={0.25}
+            placeholder="e.g. 7.5"
             showSlider
           />
 

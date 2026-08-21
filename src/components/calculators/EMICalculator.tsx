@@ -15,10 +15,10 @@ import { downloadAsPDF, downloadAsPNG } from "@/lib/export/pdfExport";
 import { TrendingDown, Zap } from "lucide-react";
 
 export const EMICalculator: React.FC = () => {
-  const [loanAmount, setLoanAmount] = useState<number>(1000000);
-  const [interestRate, setInterestRate] = useState<number>(9.0);
-  const [loanYears, setLoanYears] = useState<number>(10);
-  const [extraPayment, setExtraPayment] = useState<number>(2000);
+  const [loanAmount, setLoanAmount] = useState<number>(0);
+  const [interestRate, setInterestRate] = useState<number>(0);
+  const [loanYears, setLoanYears] = useState<number>(0);
+  const [extraPayment, setExtraPayment] = useState<number>(0);
 
   const [result, setResult] = useState<EMIResult | null>(null);
   const [isQROpen, setIsQROpen] = useState(false);
@@ -82,6 +82,7 @@ export const EMICalculator: React.FC = () => {
             min={0}
             max={30}
             step={0.25}
+            placeholder="e.g. 9.0"
             showSlider
             required
           />
